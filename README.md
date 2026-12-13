@@ -123,3 +123,4 @@ Open **Plugins > Manage and Install Plugins**, search the repository, and click 
 QGIS is developed and distributed by the QGIS project under the GNU General Public License. Windows is a trademark of Microsoft Corporation. Layer format names such as Shapefile and GeoPackage belong to their respective standards bodies.
 
 <!-- m:c10c3cd54d -->
+
